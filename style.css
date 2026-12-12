@@ -1,0 +1,330 @@
+
+/* =================================
+   1. GLOBAL STYLES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d1117;
+    color: #c9d1d9;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: #58a6ff;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* =================================
+   2. HEADER
+================================= */
+
+header {
+    text-align: center;
+    padding: 35px 20px;
+    background: #161b22;
+    border-bottom: 1px solid #30363d;
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #8b949e;
+    font-size: 15px;
+}
+
+
+/* =================================
+   3. MAIN CONTAINER
+================================= */
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+
+/* =================================
+   4. SEARCH SECTION
+================================= */
+
+#searchSection {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+#searchInput {
+    width: 70%;
+    max-width: 500px;
+    padding: 14px;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    background: #161b22;
+    color: white;
+    outline: none;
+    font-size: 15px;
+}
+
+#searchInput:focus {
+    border-color: #58a6ff;
+}
+
+#searchBtn {
+    padding: 14px 24px;
+    background: #238636;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#searchBtn:hover {
+    background: #2ea043;
+}
+
+#searchBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =================================
+   5. LOADING & ERROR
+================================= */
+
+#loading {
+    text-align: center;
+    color: #58a6ff;
+    margin: 20px 0;
+}
+
+#errorMessage {
+    text-align: center;
+    color: #f85149;
+    background: #35171b;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+
+/* =================================
+   6. PROFILE SECTION
+================================= */
+
+#profileContainer {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 35px;
+}
+
+#profileDetails {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.profile-avatar {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid #30363d;
+    object-fit: cover;
+}
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-info h2 {
+    color: white;
+    margin-bottom: 8px;
+    font-size: 25px;
+}
+
+.profile-info p {
+    color: #8b949e;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.profile-stats {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.profile-stats span {
+    background: #21262d;
+    padding: 9px 13px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+
+/* =================================
+   7. REPOSITORY SECTION
+================================= */
+
+#repoSection h2 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+
+/* =================================
+   8. REPOSITORY CONTROLS
+================================= */
+
+#repoControls {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+}
+
+#repoSearch,
+#repoSort,
+#languageFilter {
+    padding: 12px;
+    background: #161b22;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+#repoSearch {
+    flex: 1;
+    min-width: 180px;
+}
+
+#repoSearch:focus,
+#repoSort:focus,
+#languageFilter:focus {
+    border-color: #58a6ff;
+}
+
+
+/* =================================
+   9. REPOSITORY GRID
+================================= */
+
+#repoContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+
+/* =================================
+   10. REPOSITORY CARDS
+================================= */
+
+.repo-card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s;
+    min-width: 0;
+}
+
+.repo-card:hover {
+    border-color: #58a6ff;
+    transform: translateY(-3px);
+}
+
+.repo-card a {
+    display: inline-block;
+    color: #58a6ff;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.repo-card p {
+    color: #8b949e;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+
+/* =================================
+   11. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 650px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    #searchSection {
+        flex-direction: column;
+    }
+
+    #searchInput {
+        width: 100%;
+        max-width: none;
+    }
+
+    #searchBtn {
+        width: 100%;
+    }
+
+    #profileDetails {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-stats {
+        justify-content: center;
+    }
+
+    #repoContainer {
+        grid-template-columns: 1fr;
+    }
+
+    #repoControls {
+        flex-direction: column;
+    }
+
+    #repoSearch,
+    #repoSort,
+    #languageFilter {
+        width: 100%;
+    }
+}

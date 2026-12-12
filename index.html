@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>GitHub Profile Finder</h1>
+        <p>Discover GitHub profiles and repositories</p>
+    </header>
+
+    <main>
+
+        <!-- Search Section -->
+        <section id="searchSection">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Enter GitHub username"
+            >
+            <button id="searchBtn">Search</button>
+        </section>
+
+        <!-- Loading Section -->
+        <p id="loading" hidden>Loading profile...</p>
+
+        <!-- Error Section -->
+        <p id="errorMessage" hidden></p>
+
+        <!-- Profile Section -->
+        <section id="profileContainer" hidden>
+            <div id="profileDetails">
+                <!-- Profile information will appear here -->
+            </div>
+        </section>
+
+        <!-- Repository Section -->
+        <section id="repoSection" hidden>
+            <h2>Repositories</h2>
+
+            <div id="repoControls">
+                <!-- Search and sorting controls -->
+            </div>
+
+            <div id="repoContainer">
+                <!-- Repository cards will appear here -->
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
